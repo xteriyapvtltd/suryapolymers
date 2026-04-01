@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --variant-dark: &.dark;
+}
+
+/* --- Universal Dark Mode Fix --- */
+.dark body, 
+.dark #root,
+.dark .min-h-screen {
+  background-color: #0f172a !important; /* Soft Dark Background */
+  color: #e2e8f0 !important;
+}
+
+/* Daii, idhu dhaan mukkiyam! Sections and Divs la irukka white background-ah force pannu */
+.dark div, 
+.dark section, 
+.dark header, 
+.dark footer,
+.dark main {
+  /* Agar sections la 'bg-white' class irundhaalum, idhu adha override pannidum */
+  background-color: transparent !important;
+}
+
+/* Content cards and specific sections-ku matum light dark kuduthu differentiate pannalaam */
+.dark .bg-white, 
+.dark .bg-slate-50, 
+.dark .bg-gray-50 {
+  background-color: rgba(30, 41, 59, 0.5) !important; /* Lighter slate transparent background */
+}
+
+/* Input boxes and Form background fix */
+.dark input, 
+.dark textarea, 
+.dark select {
+  background-color: #1e293b !important;
+  color: white !important;
+  border-color: #334155 !important;
+}
+
+/* Hero Section "ELITE INTERIORS" text shadow and color */
+.dark h1 {
+  color: #ffffff !important;
+  text-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation Link Colors */
+.dark nav a {
+  color: #cbd5e1 !important;
+}
+.dark nav a:hover {
+  color: #fb923c !important; /* Orange hover */
+}
